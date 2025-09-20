@@ -27,7 +27,7 @@ return [
     ],
     'alignment' => [
         'heading' => 'center',
-        'container' => 'center',
+        'container' => 'right',
     ],
     'favicon' => [
         'light' => '/storage/auth/favicon.png',
